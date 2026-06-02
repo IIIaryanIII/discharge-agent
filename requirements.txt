@@ -1,0 +1,7 @@
+google-genai
+groq
+pdfplumber
+pypdf
+python-dotenv
+rich
+tenacity
